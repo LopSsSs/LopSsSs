@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1f6feb"/></linearGradient></defs>
+<rect width="1200" height="320" fill="url(#g)"/>
+<circle cx="1080" cy="40" r="150" fill="#ffffff" opacity="0.07"/><circle cx="90" cy="300" r="110" fill="#ffffff" opacity="0.05"/>
+<text x="70" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">David Lopes Iglesias</text>
+<text x="72" y="185" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#dbeafe">Data Engineering · Automatización · IA aplicada</text>
+<text x="72" y="235" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#93c5fd">Python · SQL · ETL · Airflow · Kafka · AWS · Docker</text>
+<text x="72" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#bfdbfe">Málaga, España · Remoto en toda España</text>
+</svg>
