@@ -28,6 +28,9 @@ remoto en España.
 |---|---|
 | [data-ai-etl-api-rag](https://github.com/LopSsSs/data-ai-etl-api-rag) | ETL CSV → SQL con pandas, API FastAPI, RAG TF-IDF con LLM opcional, Docker Compose con PostgreSQL y tests |
 | [aws-s3-lambda-etl](https://github.com/LopSsSs/aws-s3-lambda-etl) | Flujo AWS S3 → Lambda en Python con SAM, IAM mínimo, logs en CloudWatch y tests |
+| [autonomo](https://github.com/LopSsSs/autonomo) | PWA de facturación, gastos y fiscalidad para autónomos y pymes, con OCR de facturas |
+| [trading-floor-demo](https://github.com/LopSsSs/trading-floor-demo) | Motor de simulación de trading con dinero ficticio: Deno, TypeScript y PostgreSQL |
+| [vesta-voz](https://github.com/LopSsSs/vesta-voz) | Voz clonada en español con F5-TTS y PyTorch en GPU local, servida por API HTTP |
 | [ClientFlow](https://github.com/LopSsSs/ClientFlow) | CRM para servicios de campo: Next.js, TypeScript, Postgres y pagos con Stripe |
 | [mediterraneum-nuevo-](https://github.com/LopSsSs/mediterraneum-nuevo-) | Suite de gestión de jardinería: presupuestos con IA, CRM, almacén y rutas en una PWA |
 | [App-Gastos](https://github.com/LopSsSs/App-Gastos) | PWA de gastos con OCR de tickets e IA sobre Neon Postgres |
